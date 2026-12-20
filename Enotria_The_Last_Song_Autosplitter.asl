@@ -186,6 +186,18 @@ split
 		vars.doNotSplitRegion = 0;
 	}
 	
+	//When entering Strale Velata
+	
+	if(current.xCoord > -24162.1 && current.xCoord < -22828.9 && current.yCoord > -19765.5 && current.yCoord < -17926.6 && current.zCoord > 17257.1 && current.zCoord < 17730.0 && vars.doNotSplitRegion == 0)
+	{
+		vars.doNotSplitRegion = 1;
+	}
+	
+	if(current.xCoord > -120512.3 && current.xCoord < -120393.4 && current.yCoord > -284669.1 && current.yCoord < -284013.8 && current.zCoord > 96500.1 && current.zCoord < 96900.4 && vars.doNotSplitRegion == 1)
+	{
+		vars.doNotSplitRegion = 0;
+	}
+	
 	
 	//Astrarium Ascendant case (since can be defeated while out of combat)
 	
