@@ -163,7 +163,7 @@ split
 	
 	//When entering Falesia
 	
-	if(current.xCoord > -17331.6 && current.xCoord < -16801.1 && current.yCoord > 39030.5 && current.yCoord < 408123.0 && current.zCoord > 9400.0 && current.zCoord < 9800.0 && vars.doNotSplitRegion == 0)
+	if(current.xCoord > -17852.0 && current.xCoord < -17061.7 && current.yCoord > 39100.2 && current.yCoord < 40925.1 && current.zCoord > 9400.0 && current.zCoord < 9900.0 && vars.doNotSplitRegion == 0)
 	{
 		vars.doNotSplitRegion = 1;
 	}
